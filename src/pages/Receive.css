@@ -1,0 +1,311 @@
+.rec__body {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* QR Card Styling */
+.rec__qr-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 24px;
+  background: var(--surface-1);
+}
+
+.rec__qr-glow {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(34, 197, 94, 0.15) 0%, rgba(34, 197, 94, 0) 70%);
+  pointer-events: none;
+}
+
+.rec__card-title {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.rec__card-sub {
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 380px;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+/* Premium QR Frame */
+.rec__qr-container {
+  position: relative;
+  padding: 16px;
+  background: #fff;
+  border-radius: var(--r-xl);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  margin-bottom: 24px;
+}
+
+.rec__qr-border-corner {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--green-500);
+}
+
+.rec__qr-border-corner.top-left {
+  top: -4px;
+  left: -4px;
+  border-right: none;
+  border-bottom: none;
+  border-top-left-radius: 6px;
+}
+
+.rec__qr-border-corner.top-right {
+  top: -4px;
+  right: -4px;
+  border-left: none;
+  border-bottom: none;
+  border-top-right-radius: 6px;
+}
+
+.rec__qr-border-corner.bottom-left {
+  bottom: -4px;
+  left: -4px;
+  border-right: none;
+  border-top: none;
+  border-bottom-left-radius: 6px;
+}
+
+.rec__qr-border-corner.bottom-right {
+  bottom: -4px;
+  right: -4px;
+  border-left: none;
+  border-top: none;
+  border-bottom-right-radius: 6px;
+}
+
+.rec__qr-mesh {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3px;
+  width: 180px;
+  height: 180px;
+}
+
+.rec__qr-dot {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 2px;
+}
+
+.rec__qr-dot.filled {
+  background: #0f172a;
+}
+
+.rec__qr-dot.corner {
+  background: var(--green-600);
+}
+
+/* Username Chip */
+.rec__profile-badge {
+  display: inline-flex;
+  align-items: center;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 32px;
+}
+
+.rec__profile-at {
+  color: var(--green-500);
+  margin-right: 2px;
+}
+
+.rec__profile-name {
+  color: var(--text-primary);
+}
+
+/* Inputs row */
+.rec__inputs-row {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 32px;
+}
+
+.rec__actions {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 440px;
+}
+
+/* Hologram Card */
+.rec__hologram-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.586/1;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.rec__holo-wave {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(34, 197, 94, 0.12) 0%, rgba(99, 102, 241, 0.08) 35%, rgba(0, 0, 0, 0) 70%);
+  animation: rotateHolo 15s infinite linear;
+  pointer-events: none;
+}
+
+@keyframes rotateHolo {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.rec__holo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rec__holo-logo {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rec__holo-network {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--green-400);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background: rgba(34, 197, 94, 0.1);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.rec__holo-chip {
+  width: 38px;
+  height: 28px;
+  background: linear-gradient(135deg, #fbbf24, #d97706);
+  border-radius: 6px;
+  margin-top: 12px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.rec__holo-chip .chip-line {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.rec__holo-chip .chip-line:nth-child(1) { top: 30%; left: 0; right: 0; height: 1px; }
+.rec__holo-chip .chip-line:nth-child(2) { bottom: 30%; left: 0; right: 0; height: 1px; }
+.rec__holo-chip .chip-line:nth-child(3) { left: 50%; top: 0; bottom: 0; width: 1px; }
+
+.rec__holo-details {
+  margin-top: auto;
+}
+
+.rec__holo-addr {
+  font-family: monospace;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 0.15em;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.rec__holo-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.rec__holo-label {
+  display: block;
+  font-size: 8px;
+  color: var(--text-tertiary);
+  letter-spacing: 0.05em;
+  margin-bottom: 2px;
+}
+
+.rec__holo-value {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Guide List */
+.rec__guide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.rec__guide-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.rec__guide-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.rec__guide-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.rec__guide-desc {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .rec__body {
+    grid-template-columns: 1fr;
+  }
+}

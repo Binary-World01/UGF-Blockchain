@@ -1,0 +1,194 @@
+.inv__body {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+/* Chart Container */
+.inv__chart-card {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.inv__chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.inv__chart-symbol {
+  display: block;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
+}
+
+.inv__chart-name {
+  display: block;
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-top: 2px;
+}
+
+.inv__chart-price {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.inv__sparkline-container {
+  width: 100%;
+  height: 140px;
+  margin-top: 16px;
+}
+
+.inv__sparkline-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Stock Card Selectors */
+.inv__stock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.inv__stock-card {
+  padding: 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  cursor: pointer;
+  transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+.inv__stock-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
+}
+
+.inv__stock-card.active {
+  background: rgba(245, 158, 11, 0.05);
+  border-color: var(--amber-500);
+}
+
+.inv__st-symbol {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: 2px;
+}
+
+.inv__st-name {
+  display: block;
+  font-size: 11px;
+  color: var(--text-tertiary);
+  margin-bottom: 12px;
+}
+
+.inv__st-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.inv__st-price {
+  color: var(--text-primary);
+}
+
+/* Trade Panel styling */
+.inv__trade-panel {
+  padding: 24px;
+}
+
+.inv__trade-title {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.inv__trade-sub {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  margin-bottom: 20px;
+}
+
+.inv__trade-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.inv__quick-percentages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.inv__calc-box {
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 10px 14px;
+}
+
+.inv__holdings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inv__holding-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.inv__holding-sym {
+  display: block;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.inv__holding-qty {
+  display: block;
+  font-size: 10px;
+  color: var(--text-tertiary);
+  margin-top: 1px;
+}
+
+.inv__holding-val {
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.inv__portfolio-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 800;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 800px) {
+  .inv__body {
+    grid-template-columns: 1fr;
+  }
+}
